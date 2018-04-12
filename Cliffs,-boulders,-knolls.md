@@ -21,7 +21,7 @@ Number of the maximum area of individual cliffs.\
 Format: number\
 Units: meters\
 Default value: 500\
-**Maximum distance (meters) between the original and the simplified curve (Douglas–Peucker algorithm) **\
+**Maximum distance (meters) between the original and the simplified curve (Douglas–Peucker algorithm)**\
 Parameter for curve simplification using the Douglas-Peucker algorithm. The number specifies the maximum distance of the simplified curve from the original.\
 Format: number, integer (1-50)\
 Units: meters\
