@@ -5,21 +5,21 @@ Automatic creation of contours. Creating contours from DEM (digital elevation mo
 Used tools: Contour (GDAL), Field calculator
 ## Input parameters
 ### Digital elevation model (raster)
-Raster representing the height of the terrain.
+Raster representing the height of the terrain.\
 Format: raster
 ### Formula for thickened contours (25 = interval of thickened contour is 25 meters)
-if(("ELEV" % (thickened contour interval))=0,1,0)
+if(("ELEV" % (thickened contour interval))=0,1,0)\
 If the contour elevation is divided by the thickened contour interval and the rest is 0 (it is the thickened contour), if not, the value of the attribute is 0. The name of attribute with values 0 or 1 is thick.
 If there is not principal contour interval of 5 meters, thickened contour interval after the modulo must be changed.
-When the interval of thickened contours is a decimal number, it must be written with a dot. For example: 12.5 -> if(("ELEV" % 12.5)=0,1,0)).
-Format: String
+When the interval of thickened contours is a decimal number, it must be written with a dot. For example: 12.5 -> if(("ELEV" % 12.5)=0,1,0)).\
+Format: String\
 Default value: if(("ELEV" % 25)=0,1,0)
 ### Contour interval
-Difference in elevation between successive contour lines.
-Format: number (may be decimal) (0.5 - 20.0)
-Units: meters
+Difference in elevation between successive contour lines.\
+Format: number (may be decimal) (0.5 - 20.0)\
+Units: meters\
 Default value: 5
 ## Outputs
 ### Contours
-Contours with attribute "thick" (selected thickened contours).
+Contours with attribute "thick" (selected thickened contours).\
 Format: vector, polyline
