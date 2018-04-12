@@ -23,3 +23,5 @@ Default value: 5
 ### Contours
 Contours with attribute "thick" (selected thickened contours).\
 Format: vector, polyline
+![Created contours (red)](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/contour-create.png)
+![Model Create principal and thickened contours](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/create-principal-thickened-contours.PNG)
