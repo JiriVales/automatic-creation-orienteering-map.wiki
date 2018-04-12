@@ -121,7 +121,7 @@ Format: vector, point
 _Picture: Created knolls/boulders (red points), form lines of knolls (red lines)_
 
 ## Removal of collisions of knolls with cliffs
-![Model Removal of collisions of knolls with cliffs](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/removal-knolls-cliffs.PNG)
+![Model Removal of collisions of knolls with cliffs](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/removal-knolls-cliffs.PNG) \
 _Picture: Model Removal of collisions of knolls with cliffs_
 ### Algorithm description
 Removal of collisions of small knolls/boulders with cliffs.\
