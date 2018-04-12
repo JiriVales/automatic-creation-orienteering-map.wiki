@@ -3,8 +3,8 @@ Tools for creating orienteering contours.
 ## Algorithm description
 Automatic creation of contours. Creating contours from DEM (digital elevation model) and selected thickened contours in attribute "thick" (value 0 or 1).
 Used tools: Contour (GDAL), Field calculator
-## # Input parameters
-###Digital elevation model (raster)
+## Input parameters
+### Digital elevation model (raster)
 Raster representing the height of the terrain.
 Format: raster
 ### Formula for thickened contours (25 = interval of thickened contour is 25 meters)
@@ -22,4 +22,4 @@ Default value: 5
 ## Outputs
 ### Contours
 Contours with attribute "thick" (selected thickened contours).
-Format: vector, polyene
+Format: vector, polyline
