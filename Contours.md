@@ -1,7 +1,7 @@
 Tools for creating orienteering contours.
 # Create principal and thickened contours
 ## Algorithm description
-Automatic creation of contours. Creating contours from DEM (digital elevation model) and selected thickened contours in attribute "thick" (value 0 or 1).
+Automatic creation of contours. Creating contours from DEM (digital elevation model) and selected thickened contours in attribute "thick" (value 0 or 1).\
 Used tools: Contour (GDAL), Field calculator
 ## Input parameters
 ### Digital elevation model (raster)
