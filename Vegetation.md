@@ -34,7 +34,7 @@ Parameter for curve (polygon boundary) simplification using the Douglas-Peucker 
 Format: number, can be decimal (0.5-50)\
 Units: meters\
 Default value: 3\
-**Distance (meters) between the created points at the polygon boundary (Chaiken algorithm) **\
+**Distance (meters) between the created points at the polygon boundary (Chaiken algorithm)**\
 Parameter for smoothing polygon boundary using Chaiken algorithm. Distance between the created points at the polygon boundary.\
 Format: number, can be decimal (0.5-50)\
 Units: meters\
