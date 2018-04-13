@@ -54,11 +54,11 @@ Format: vector, polygon\
 **Vegetation_walk_fight**\
 Area of Vegetation: walk or Vegetation: fight.\
 Format: vector, polygon
-![vegetation height](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/vegetation-height.png)
+![vegetation height](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/vegetation-height.png)\
 _Picture: Created vegetation (left), orienteering map (right)_
-![Vegetation slow running (left, green), walk, fight (right, dark green)](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/vegetation-slow-fight-height.png)
+![Vegetation slow running (left, green), walk, fight (right, dark green)](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/vegetation-slow-fight-height.png)\
 _Picture: Vegetation: slow running (left, green), Vegetation: walk, fight (right, dark green)_
-![Created open lands (yellow)](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/open-land-height.PNG)
+![Created open lands (yellow)](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/open-land-height.PNG)\
 _Picture: Created open lands (yellow)_
 
 ## Create open land (height&RUIAN)
