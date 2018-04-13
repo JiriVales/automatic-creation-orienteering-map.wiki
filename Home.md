@@ -6,4 +6,4 @@ The input parameters of the tools are\
 * data of RÚIAN (Czech republic): parcels, (buildings)
 
 More information soon in my bachelor thesis (in czech language).\
-Created 2017-2018 by Jiří Valeš /
+Created 2017-2018 by Jiří Valeš 
