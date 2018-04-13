@@ -87,7 +87,7 @@ Format: vector, polygon
 _Picture: Open land = orange polygons (Rough open land = yellow polygons)_
 
 ## Create cultivated land (height&RUIAN)
-![Model Create cultivated land](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/create-cultivated-land(height-RUIAN).PNG)
+![Model Create cultivated land](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/create-cultivated-land(height-RUIAN).PNG)\
 _Picture: Model Create cultivated land (height&RUIAN)_
 ### Algorithm description
 Tool to find cultivated land (intersections between RUIAN parcel with land type (attribute) = 2 (field) and open land by height.\
