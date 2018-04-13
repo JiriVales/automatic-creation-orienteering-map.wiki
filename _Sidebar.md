@@ -10,7 +10,9 @@
 * [Smooth orienteering contours](https://github.com/JiriVales/orienteering-tools/wiki/Contours#smooth-orienteering-contours)
 * [Create orienteering contours (basic version)](https://github.com/JiriVales/orienteering-tools/wiki/Contours#create-orienteering-contours-basic-version)
 * [Find contour of depression](https://github.com/JiriVales/orienteering-tools/wiki/Contours#find-contour-of-depression)
-
-
-
+3. [Depressions, pits](https://github.com/JiriVales/orienteering-tools/wiki/Depressions,-pits)
+* [Find depression area](https://github.com/JiriVales/orienteering-tools/wiki/Depressions,-pits#find-depression-area)
+* [Create pits and form lines of depressions](https://github.com/JiriVales/orienteering-tools/wiki/Depressions,-pits#create-pits-and-form-lines-of-depressions)
+* [Create pits](https://github.com/JiriVales/orienteering-tools/wiki/Depressions,-pits#create-pits)
+* [Create form lines of depressions](https://github.com/JiriVales/orienteering-tools/wiki/Depressions,-pits#create-form-lines-of-depressions)
 
