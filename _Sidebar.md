@@ -15,4 +15,12 @@
 * [Create pits and form lines of depressions](https://github.com/JiriVales/orienteering-tools/wiki/Depressions,-pits#create-pits-and-form-lines-of-depressions)
 * [Create pits](https://github.com/JiriVales/orienteering-tools/wiki/Depressions,-pits#create-pits)
 * [Create form lines of depressions](https://github.com/JiriVales/orienteering-tools/wiki/Depressions,-pits#create-form-lines-of-depressions)
-
+4. [Man-made features](https://github.com/JiriVales/orienteering-tools/wiki/Man-made-features)
+* [Create roads, paths (OSM)](https://github.com/JiriVales/orienteering-tools/wiki/Man-made-features#create-roads-paths-osm)
+* [Buildings differentiation by size (ISOM)](https://github.com/JiriVales/orienteering-tools/wiki/Man-made-features#buildings-differentiation-by-size-isom)
+5. [Vegetation](https://github.com/JiriVales/orienteering-tools/wiki/Vegetation)
+* [Create vegetation by height](https://github.com/JiriVales/orienteering-tools/wiki/Vegetation#create-vegetation-by-height)
+* [Create open land (height&RUIAN)](https://github.com/JiriVales/orienteering-tools/wiki/Vegetation#create-open-land-heightruian)
+* [Create cultivated land (height&RUIAN)](https://github.com/JiriVales/orienteering-tools/wiki/Vegetation#create-cultivated-land-heightruian)
+6. [Water](https://github.com/JiriVales/orienteering-tools/wiki/Water)
+* [Create water area (LIDAR points)](https://github.com/JiriVales/orienteering-tools/wiki/Water#create-water-area-lidar-points)
