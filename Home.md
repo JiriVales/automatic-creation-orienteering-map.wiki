@@ -7,3 +7,9 @@ The input parameters of the tools are
 
 More information soon in my bachelor thesis (in czech language).\
 Created 2017-2018 by Jiří Valeš 
+
+![to orienteering objects](https://github.com/JiriVales/automatic-creation-orienteering-map/blob/master/pictures/toorienteeringobjects.png)
+
+![Compare](https://github.com/JiriVales/automatic-creation-orienteering-map/blob/master/pictures/compare.png)
+
+![Created map](https://github.com/JiriVales/automatic-creation-orienteering-map/blob/master/pictures/sedmihori1.png)
