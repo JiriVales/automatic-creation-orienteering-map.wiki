@@ -15,3 +15,6 @@ _Comparison of created map with orienteering map_
 
 ![Created map](https://github.com/JiriVales/automatic-creation-orienteering-map/blob/master/pictures/sedmihori1.png)
 _Created map (visualization in OpenOrienteering Mapper)_
+
+![Created map 2](https://github.com/JiriVales/automatic-creation-orienteering-map/blob/master/pictures/sedmihori2.png)
+_Created map (visualization in OpenOrienteering Mapper)_
