@@ -11,5 +11,7 @@ Created 2017-2018 by Jiří Valeš
 ![to orienteering objects](https://github.com/JiriVales/automatic-creation-orienteering-map/blob/master/pictures/toorienteeringobjects.png)
 
 ![Compare](https://github.com/JiriVales/automatic-creation-orienteering-map/blob/master/pictures/compare.png)
+_Comparison of created map with orienteering map_
 
 ![Created map](https://github.com/JiriVales/automatic-creation-orienteering-map/blob/master/pictures/sedmihori1.png)
+_Created map (visualization in OpenOrienteering Mapper)_
