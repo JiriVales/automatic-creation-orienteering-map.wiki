@@ -65,11 +65,11 @@ _Picture: Created open lands (yellow)_
 ![Create open land](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/create-open-land(height-RUIAN).PNG)
 _Picture: Model Create open land (height&RUIAN)_
 ### Algorithm description
-Tool to find open land. Intersections between RUIAN parcel with land type (attribute) = 5 (garden) or 7 (permanent grassland) or 8 (permanent grassland) and open land by height.\
+Tool to find open land. Intersections between RUIAN sites with land type (attribute) = 5 (garden) or 7 (permanent grassland) or 8 (permanent grassland) and open land by height.\
 Used tools: Select by expression, Save selected features, Extract by location
 ### Input parameters
-**RUIAN: parcels with attributes**\
-Layer of parcels (RUIAN), attribute name of type of land must be druhpozemk (or you must change name of attribute in Expression for extract corresponding polygons from RUIAN by attribute).\
+**RUIAN: sites with attributes**\
+Layer of sites (RUIAN), attribute name of type of land must be druhpozemk (or you must change name of attribute in Expression for extract corresponding polygons from RUIAN by attribute).\
 Format: vector, polygon\
 **Vegetation height: open land**\
 Open land by vegetation height.\
@@ -90,11 +90,11 @@ _Picture: Open land = orange polygons (Rough open land = yellow polygons)_
 ![Model Create cultivated land](https://github.com/JiriVales/orienteering-tools/blob/master/pictures/create-cultivated-land(height-RUIAN).PNG)\
 _Picture: Model Create cultivated land (height&RUIAN)_
 ### Algorithm description
-Tool to find cultivated land (intersections between RUIAN parcel with land type (attribute) = 2 (field) and open land by height.\
+Tool to find cultivated land (intersections between RUIAN sites with land type (attribute) = 2 (field) and open land by height.\
 Used tools: Select by expression,Save selected features, Extract by location
 ### Input parameters
-**RUIAN: parcels with attributes**\
-Layer of parcels (RUIAN), attribute name of type of land must be druhpozemk (or you must change name of attribute in Expression for extract corresponding polygons from RUIAN by attribute).\
+**RUIAN: sites with attributes**\
+Layer of sites (RUIAN), attribute name of type of land must be druhpozemk (or you must change name of attribute in Expression for extract corresponding polygons from RUIAN by attribute).\
 Format: vector, polygon\
 **Vegetation height: open land**\
 Open land by vegetation height.\
