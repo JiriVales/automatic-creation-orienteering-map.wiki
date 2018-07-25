@@ -5,7 +5,7 @@ The input parameters of the tools are
 * OpenStreetMap features: roads (.shp from geofabrik.de)
 * data of RÚIAN (Czech republic): parcels, (buildings)
 
-More information in my bachelor thesis (in czech language).\
+More information in [bachelor thesis](https://portal.zcu.cz/portal/studium/prohlizeni.html?pc_pagenavigationalstate=H4sIAAAAAAAAAGNgYGBkYDM1Njc3MBFmZADxOIpLEktSvVMrwTwRXUsjI2NjcyMDYzMLUxNzcxNLU0OgDAMAB-dCnzoAAAA*#prohlizeniSearchResult) (in czech language).\
 Created 2017-2018 by Jiří Valeš 
 
 ![to orienteering objects](https://github.com/JiriVales/automatic-creation-orienteering-map/blob/master/pictures/toorienteeringobjects.png)
